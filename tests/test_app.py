@@ -1,4 +1,4 @@
-from app import add, subtract
+from app import add, pending_after_shift, subtract
 
 
 def test_add_positive_numbers():
@@ -23,3 +23,15 @@ def test_subtract_negative_result():
 
 def test_subtract_equal_numbers():
     assert subtract(5, 5) == 0
+
+
+def test_pending_after_shift_positive_numbers():
+    assert pending_after_shift(9, 4, 5) == 8
+
+
+def test_pending_after_shift_all_resolved():
+    assert pending_after_shift(5, 5, 10) == 0
+
+
+def test_pending_after_shift_without_new_tickets():
+    assert pending_after_shift(10, 0, 5) == 5

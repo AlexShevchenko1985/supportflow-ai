@@ -7,6 +7,10 @@ SupportFlow AI is a learning project for a customer support request processing s
 The project contains initial Python functions and six tests.
 AI features are not implemented yet.
 
+## Learning Notes
+
+- [Day 1: Python, environment, tests and Git (Russian)](docs/cheatsheets/day-01.md)
+
 ## Requirements
 
 - Python 3.15 (tested with 3.15.2)
