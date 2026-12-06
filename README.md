@@ -4,12 +4,20 @@ SupportFlow AI is a learning project for a customer support request processing s
 
 ## Current Status
 
-The project contains initial Python functions and six tests.
+The project contains ticket calculations, field preparation, processing functions and file loaders, with 76 tests.
 AI features are not implemented yet.
 
 ## Learning Notes
 
+[All daily cheat sheets (Russian)](docs/cheatsheets/README.md)
+
 - [Day 1: Python, environment, tests and Git (Russian)](docs/cheatsheets/day-01.md)
+- [Day 2: Types, strings and Decimal (Russian)](docs/cheatsheets/day-02.md)
+- [Day 3: Conditions and loops (Russian)](docs/cheatsheets/day-03.md)
+- [Day 4: Python collections (Russian)](docs/cheatsheets/day-04.md)
+- [Day 5: Functions, arguments and side effects (Russian)](docs/cheatsheets/day-05.md)
+- [Day 6: Exceptions and files (Russian)](docs/cheatsheets/day-06.md)
+- [Day 7: JSON, CSV, dates and time zones (Russian)](docs/cheatsheets/day-07.md)
 
 ## Requirements
 
@@ -31,12 +39,14 @@ source .venv/bin/activate
 
 ```bash
 python -m pip install -r requirements-dev.txt
+python -m pip install -e .
 ```
 
 ### Run the Program
 
 ```bash
 python app.py
+python -m supportflow.messages
 ```
 
 ### Run Tests

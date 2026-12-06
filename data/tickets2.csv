@@ -1,0 +1,4 @@
+id,subject,is_resolved
+101,Delivery question,false
+102,Refund request,true
+103,Login problem,false
