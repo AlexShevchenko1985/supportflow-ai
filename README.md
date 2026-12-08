@@ -4,7 +4,7 @@ SupportFlow AI is a learning project for a customer support request processing s
 
 ## Current Status
 
-The project contains ticket calculations, field preparation, processing functions and file loaders, with 76 tests.
+The project contains ticket calculations, field preparation, processing functions, file loaders and Agent, Ticket and TicketNote models, with 88 tests.
 AI features are not implemented yet.
 
 ## Learning Notes
@@ -18,6 +18,8 @@ AI features are not implemented yet.
 - [Day 5: Functions, arguments and side effects (Russian)](docs/cheatsheets/day-05.md)
 - [Day 6: Exceptions and files (Russian)](docs/cheatsheets/day-06.md)
 - [Day 7: JSON, CSV, dates and time zones (Russian)](docs/cheatsheets/day-07.md)
+- [Day 8: Modules, packages and project configuration (Russian)](docs/cheatsheets/day-08.md)
+- [Day 9: Classes, dataclass and composition (Russian)](docs/cheatsheets/day-09.md)
 
 ## Requirements
 
