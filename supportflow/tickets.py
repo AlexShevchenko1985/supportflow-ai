@@ -1,15 +1,16 @@
+from supportflow.agents import Agent
 from supportflow.notes import TicketNote
 
 
 class Ticket:
-    def __init__(self, ticket_id, subject):
+    def __init__(self, ticket_id: int, subject: str) -> None:
         self.ticket_id = ticket_id
         self.subject = subject.strip()
         self.is_resolved = False
-        self.agent = None
-        self.notes = []
+        self.agent: Agent | None = None
+        self.notes: list[TicketNote] = []
 
-    def resolve(self):
+    def resolve(self) -> None:
         self.is_resolved = True
 
     def reopen(self):
@@ -18,11 +19,22 @@ class Ticket:
 
         self.is_resolved = False
 
-    def assign_agent(self, agent):
+    def assign_agent(self, agent: Agent) -> None:
         self.agent = agent
 
     def add_note(self, note):
         self.notes.append(note)
+
+
+def get_ticket_subject(ticket: Ticket | None) -> str:
+
+    if ticket is None:
+        return "No ticket"
+
+    if not isinstance(ticket, Ticket):
+        raise TypeError("ticket must be a Ticket or None")
+
+    return ticket.subject
 
 
 if __name__ == "__main__":

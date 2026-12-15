@@ -31,7 +31,7 @@ class TicketDesk:
 
         raise ValueError("Ticket not found")
 
-    def get_summary(self):
+    def get_summary(self) -> dict[str, int]:
 
         unresolved = 0
         resolved = 0
